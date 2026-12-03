@@ -1,62 +1,50 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00FF9D&center=true&vCenter=true&width=600&lines=Hi%20there!%20I'm%20hoomyhy%20🔺;Blockchain%20%26%20Web3%20Developer;Avalanche%20Ecosystem%20Builder;Turning%20ideas%20into%20onchain%20reality" alt="Typing SVG" />
-
-  <br/><br/>
-
-  <!-- Badges / Quick Links -->
-  <a href="https://github.com/hoomyhy?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore%20My%20Work-blue?style=for-the-badge&logo=github&logoColor=white" alt="Repos"/>
+<h1 align="center">
+ So you finally landed on my profile!  
+ <h1 align="center">
+My name is hoomyhy
+  <a target="_blank">
+    <img src="https://github.com/JayantGoel001/JayantGoel001/blob/master/GIF/Hi.gif" width="40px" />
   </a>
-  <a href="https://okechukwuhoomyhy.vercel.app">
-    
-  </a>
+</h1>
+<h3 align="center"> Engineering cool stuff | Solving problems | Creating Impact </h3>
+
+---
+
+- 👨‍💻 **SaaS | AI&ML | Fintech | Web3**
+
+- ⚡ **Building tech and tech communities...**
+
+- 💬 **Open to discussions and Collaborations**
+
+- 📫 Reach me **hassan_yaser_laz@hotmail.com** 
+
+<p><img align="left" src="https://github-readme-stats-ten-gilt.vercel.app/api/top-langs?username=hoomyhy&hide=jupyter+notebook&show_icons=true&theme=merko&title_color=ffffff&text_color=ffd700&locale=en&layout=compact" alt="hoomyhyuddin9777" /></p>
+
+<h3 align="right">Connect with me:</h3> 
   
-  
+<p align="right">
 
-  <br/><br/>
+</p>
+<p align="right">
 
-  <!-- GitHub Stats Cards -->
-  <img src="https://github-readme-stats.vercel.app/api?username=hoomyhy&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hoomyhy&theme=radical&hide_border=true" alt="Streak Stats" height="180"/>
+</p>
+<p align="right">
 
-  <br/><br/>
-</div>
+</p>
 
-### 👀 About Me
-I'm **Caelus** (He/Him) — a passionate **Blockchain Developer** and **Web3 Builder** focused on the **Avalanche ecosystem** 🔺. I build dApps, smart contracts, and tools that drive real onchain adoption, especially across Africa.
+---
 
-### 🌱 Currently Learning
-- Solidity & Smart Contract Development
-- Advanced Python for automation & scripting
-- Deep dives into Avalanche Subnets, DeFi protocols, and secure onchain UX
+So... What I do ?
 
-### 💞️ Looking to Collaborate On
-- Hackathons & Coding Competitions
-- Open-Source Web3 Projects (especially Avalanche-related)
-- Community & Educational Initiatives (teaching blockchain to African builders)
-- Full-stack dApps, NFT tools, staking dashboards, or anything onchain!
+- I work as an SDE - III, Language and framework agnostic
+- 5+ years of building software and working around AI Orchestration and Applied Machine learning
+- Consulted over 25+ startups
+- Besides this I lead tech communities with over 3000+ members
 
-### 📫 How to Reach Me
-- **Portfolio**: [okechukwuhoomyhy.vercel.app](https://okechukwuhoomyhy.vercel.app)
-- **TikTok**: 
-- **WhatsApp**: +234 916 385 4228
-- **X (Twitter)**:  | 
-- **Email**: hassan_yaser_laz@hotmail.com
+---
 
-### 😄 Fun Fact
-The first computer "bug" was a **real insect** stuck in a machine back in 1947! 🐛
+ 
+ <h2>Holopins are fun arent they?</h2>
 
-### ⚡ Tech Stack Snapshot
-React • Next.js • TypeScript • Node.js • Solidity • Avalanche C-Chain • WalletConnect • Tailwind • Vercel
-
-<div align="center">
-  <br/>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=hoomyhyech28.hoomyhyech28" alt="Profile Views"/>
-  <br/><br/>
-  Made with ❤️ in Lagos, Nigeria | Let's build the future onchain! 🚀🔺
-</div>
-
-<!---
-hoomyhyech28/hoomyhyech28 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+ 
+[![An image of @hoomyhyuddin9777's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/hoomyhyuddin9777)](https://holopin.io/@hoomyhyuddin9777)
